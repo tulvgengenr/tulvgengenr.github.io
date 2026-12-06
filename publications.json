@@ -1,5 +1,142 @@
 [
   {
+    "id": "2606.13289",
+    "title": "HYDRA-X: Native Unified Multimodal Models with Holistic Visual Tokenizers",
+    "authors": [
+      "Guozhen Zhang",
+      "Xuerui Qiu",
+      "Yutao Cui",
+      "Tianhui Song",
+      "Changlin Li",
+      "Junzhe Li",
+      "Tao Huang",
+      "Xiao Zhang",
+      "Yang Li",
+      "Jianbing Wu",
+      "Miles Yang",
+      "Zhao Zhong",
+      "Liefeng Bo",
+      "Limin Wang"
+    ],
+    "year": 2026,
+    "venue": "NeurIPS 2026",
+    "description": "Holistic visual tokenization for native unified image and video understanding, generation, and editing.",
+    "links": [
+      [
+        "Paper",
+        "https://arxiv.org/abs/2606.13289"
+      ]
+    ],
+    "first_published": "2026-06-11"
+  },
+  {
+    "id": "2605.23522",
+    "title": "Precise: SDE-Consistent Stochastic Sampling for RL Post-Training of Flow-Matching Models",
+    "authors": [
+      "Jade Zou",
+      "Tao Huang",
+      "Weijie Kong",
+      "Junzhe Li",
+      "Yue Wu",
+      "Qi Tian",
+      "Jiangfeng Xiong",
+      "Jianwei Zhang",
+      "Liefeng Bo",
+      "Zhao Zhong"
+    ],
+    "year": 2026,
+    "venue": "NeurIPS 2026",
+    "description": "SDE-consistent stochastic sampling for stable and efficient reinforcement learning post-training of flow-matching models.",
+    "links": [
+      [
+        "Paper",
+        "https://arxiv.org/abs/2605.23522"
+      ]
+    ],
+    "first_published": "2026-05-22"
+  },
+  {
+    "id": "2605.12549",
+    "title": "What Happens Before Decoding? Prefill Determines GUI Grounding in VLMs",
+    "authors": [
+      "Jiaping Lin",
+      "Fei Shen",
+      "Junzhe Li",
+      "Ping Nie",
+      "Fei Yu",
+      "Ming Li",
+      "Haizhou Li"
+    ],
+    "year": 2026,
+    "venue": "arXiv · 2026",
+    "description": "Re-Prefill revisits visual target selection before decoding to improve GUI grounding without additional training.",
+    "links": [
+      [
+        "Paper",
+        "https://arxiv.org/abs/2605.12549"
+      ],
+      [
+        "Code",
+        "https://github.com/linjiaping1/Re-Prefill"
+      ]
+    ],
+    "first_published": "2026-05-10"
+  },
+  {
+    "id": "2603.15228",
+    "title": "HYDRA: Representation Harmonized Tokenization for Multimodal Generation and Understanding",
+    "authors": [
+      "Xuerui Qiu",
+      "Yutao Cui",
+      "Guozhen Zhang",
+      "Junzhe Li",
+      "Yaqi Zhao",
+      "Xiao Zhang",
+      "Yang Li",
+      "Songtao Liu",
+      "Miles Yang",
+      "Yu Shi",
+      "Zhao Zhong",
+      "Liefeng Bo"
+    ],
+    "year": 2026,
+    "venue": "NeurIPS 2026",
+    "description": "A representation-harmonized visual tokenizer connecting structure-preserving generation with semantic understanding.",
+    "links": [
+      [
+        "Paper",
+        "https://arxiv.org/abs/2603.15228"
+      ]
+    ],
+    "first_published": "2026-03-16"
+  },
+  {
+    "id": "2602.02548",
+    "title": "ToolTok: Tool Tokenization for Efficient and Generalizable GUI Agents",
+    "authors": [
+      "Xiaoce Wang",
+      "Guibin Zhang",
+      "Junzhe Li",
+      "Jinzhe Tu",
+      "Chun Li",
+      "Ming Li"
+    ],
+    "year": 2026,
+    "venue": "arXiv · 2026",
+    "description": "Learnable tool tokens and progressive pathfinding for efficient GUI agents that generalize across screen layouts.",
+    "links": [
+      [
+        "Paper",
+        "https://arxiv.org/abs/2602.02548"
+      ],
+      [
+        "Code",
+        "https://github.com/ZephinueCode/ToolTok"
+      ]
+    ],
+    "first_published": "2026-01-30"
+  },
+  {
     "id": "2507.21802",
     "title": "MixGRPO: Unlocking Flow-based GRPO Efficiency with Mixed ODE-SDE",
     "authors": [
@@ -17,10 +154,6 @@
     ],
     "year": 2026,
     "venue": "ECCV 2026",
-    "tags": [
-      "generation",
-      "rl"
-    ],
     "image": "mixgrpo.webp",
     "highlight": true,
     "description": "Efficient reinforcement learning for flow-matching models through mixed ODE–SDE sampling and a sliding optimization window.",
@@ -41,7 +174,8 @@
         "Model",
         "https://huggingface.co/tulvgengenr/MixGRPO"
       ]
-    ]
+    ],
+    "first_published": "2025-07-29"
   },
   {
     "id": "2503.08120",
@@ -62,10 +196,6 @@
     ],
     "year": 2026,
     "venue": "ICLR 2026",
-    "tags": [
-      "generation",
-      "multimodal"
-    ],
     "image": "unif2ace.webp",
     "highlight": true,
     "description": "A unified model for fine-grained face understanding and generation, with dual discrete diffusion and a multi-level mixture-of-experts architecture.",
@@ -86,7 +216,8 @@
         "Dataset",
         "https://huggingface.co/datasets/tulvgengenr/UniF2ace-130K"
       ]
-    ]
+    ],
+    "first_published": "2025-03-11"
   },
   {
     "id": "2509.23951",
@@ -96,10 +227,6 @@
     ],
     "year": 2025,
     "venue": "Technical report · 2025",
-    "tags": [
-      "generation",
-      "multimodal"
-    ],
     "image": "hunyuanimage.webp",
     "highlight": true,
     "description": "A native multimodal foundation model unifying image understanding and generation in an autoregressive mixture-of-experts framework.",
@@ -116,183 +243,8 @@
         "Model",
         "https://huggingface.co/tencent/HunyuanImage-3.0"
       ]
-    ]
-  },
-  {
-    "id": "2606.13289",
-    "title": "HYDRA-X: Native Unified Multimodal Models with Holistic Visual Tokenizers",
-    "authors": [
-      "Guozhen Zhang",
-      "Xuerui Qiu",
-      "Yutao Cui",
-      "Tianhui Song",
-      "Changlin Li",
-      "Junzhe Li",
-      "Tao Huang",
-      "Xiao Zhang",
-      "Yang Li",
-      "Jianbing Wu",
-      "Miles Yang",
-      "Zhao Zhong",
-      "Liefeng Bo",
-      "Limin Wang"
     ],
-    "year": 2026,
-    "venue": "arXiv · 2026",
-    "tags": [
-      "generation",
-      "multimodal"
-    ],
-    "description": "Holistic visual tokenization for native unified image and video understanding, generation, and editing.",
-    "links": [
-      [
-        "Paper",
-        "https://arxiv.org/abs/2606.13289"
-      ]
-    ]
-  },
-  {
-    "id": "2603.15228",
-    "title": "HYDRA: Representation Harmonized Tokenization for Multimodal Generation and Understanding",
-    "authors": [
-      "Xuerui Qiu",
-      "Yutao Cui",
-      "Guozhen Zhang",
-      "Junzhe Li",
-      "Yaqi Zhao",
-      "Xiao Zhang",
-      "Yang Li",
-      "Songtao Liu",
-      "Miles Yang",
-      "Yu Shi",
-      "Zhao Zhong",
-      "Liefeng Bo"
-    ],
-    "year": 2026,
-    "venue": "arXiv · 2026",
-    "tags": [
-      "generation",
-      "multimodal"
-    ],
-    "description": "A representation-harmonized visual tokenizer connecting structure-preserving generation with semantic understanding.",
-    "links": [
-      [
-        "Paper",
-        "https://arxiv.org/abs/2603.15228"
-      ]
-    ]
-  },
-  {
-    "id": "2605.23522",
-    "title": "Precise: SDE-Consistent Stochastic Sampling for RL Post-Training of Flow-Matching Models",
-    "authors": [
-      "Jade Zou",
-      "Tao Huang",
-      "Weijie Kong",
-      "Junzhe Li",
-      "Yue Wu",
-      "Qi Tian",
-      "Jiangfeng Xiong",
-      "Jianwei Zhang",
-      "Liefeng Bo",
-      "Zhao Zhong"
-    ],
-    "year": 2026,
-    "venue": "arXiv · 2026",
-    "tags": [
-      "generation",
-      "rl"
-    ],
-    "description": "SDE-consistent stochastic sampling for stable and efficient reinforcement learning post-training of flow-matching models.",
-    "links": [
-      [
-        "Paper",
-        "https://arxiv.org/abs/2605.23522"
-      ]
-    ]
-  },
-  {
-    "id": "2605.12549",
-    "title": "What Happens Before Decoding? Prefill Determines GUI Grounding in VLMs",
-    "authors": [
-      "Jiaping Lin",
-      "Fei Shen",
-      "Junzhe Li",
-      "Ping Nie",
-      "Fei Yu",
-      "Ming Li",
-      "Haizhou Li"
-    ],
-    "year": 2026,
-    "venue": "arXiv · 2026",
-    "tags": [
-      "multimodal",
-      "agents"
-    ],
-    "description": "Re-Prefill revisits visual target selection before decoding to improve GUI grounding without additional training.",
-    "links": [
-      [
-        "Paper",
-        "https://arxiv.org/abs/2605.12549"
-      ],
-      [
-        "Code",
-        "https://github.com/linjiaping1/Re-Prefill"
-      ]
-    ]
-  },
-  {
-    "id": "2602.02548",
-    "title": "ToolTok: Tool Tokenization for Efficient and Generalizable GUI Agents",
-    "authors": [
-      "Xiaoce Wang",
-      "Guibin Zhang",
-      "Junzhe Li",
-      "Jinzhe Tu",
-      "Chun Li",
-      "Ming Li"
-    ],
-    "year": 2026,
-    "venue": "arXiv · 2026",
-    "tags": [
-      "multimodal",
-      "agents"
-    ],
-    "description": "Learnable tool tokens and progressive pathfinding for efficient GUI agents that generalize across screen layouts.",
-    "links": [
-      [
-        "Paper",
-        "https://arxiv.org/abs/2602.02548"
-      ],
-      [
-        "Code",
-        "https://github.com/ZephinueCode/ToolTok"
-      ]
-    ]
-  },
-  {
-    "id": "2503.14569",
-    "title": "Potential Score Matching: Debiasing Molecular Structure Sampling with Potential Energy Guidance",
-    "authors": [
-      "Liya Guo",
-      "Zun Wang",
-      "Chang Liu",
-      "Junzhe Li",
-      "Pipi Hu",
-      "Yi Zhu"
-    ],
-    "year": 2025,
-    "venue": "arXiv · 2025",
-    "tags": [
-      "science"
-    ],
-    "description": "Potential energy gradients guide diffusion models toward less biased molecular conformation distributions.",
-    "links": [
-      [
-        "Paper",
-        "https://arxiv.org/abs/2503.14569"
-      ]
-    ]
+    "first_published": "2025-09-28"
   },
   {
     "id": "jfm",
@@ -306,17 +258,14 @@
     ],
     "year": 2025,
     "venue": "Journal of Fluid Mechanics 1017, A15 · 2025",
-    "tags": [
-      "science",
-      "systems"
-    ],
     "description": "Physics-informed neural networks with distributed parallel training for three-dimensional two-phase flow simulations.",
     "links": [
       [
         "Scholar",
         "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=lQsMoJsAAAAJ&pagesize=100&citation_for_view=lQsMoJsAAAAJ:YsMSGLbcyi4C"
       ]
-    ]
+    ],
+    "first_published": "2025-08-15"
   },
   {
     "id": "migration",
@@ -331,16 +280,36 @@
     ],
     "year": 2025,
     "venue": "Computer Engineering & Science 47(5), 775 · 2025",
-    "tags": [
-      "systems"
-    ],
     "description": "面向算力网络的跨集群数据迁移系统的设计和实现。",
     "links": [
       [
         "Scholar",
         "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=lQsMoJsAAAAJ&pagesize=100&citation_for_view=lQsMoJsAAAAJ:2osOgNQ5qMEC"
       ]
-    ]
+    ],
+    "first_published": "2025-05"
+  },
+  {
+    "id": "2503.14569",
+    "title": "Potential Score Matching: Debiasing Molecular Structure Sampling with Potential Energy Guidance",
+    "authors": [
+      "Liya Guo",
+      "Zun Wang",
+      "Chang Liu",
+      "Junzhe Li",
+      "Pipi Hu",
+      "Yi Zhu"
+    ],
+    "year": 2025,
+    "venue": "arXiv · 2025",
+    "description": "Potential energy gradients guide diffusion models toward less biased molecular conformation distributions.",
+    "links": [
+      [
+        "Paper",
+        "https://arxiv.org/abs/2503.14569"
+      ]
+    ],
+    "first_published": "2025-03-18"
   },
   {
     "id": "2406.16038",
@@ -357,10 +326,6 @@
     ],
     "year": 2024,
     "venue": "arXiv · 2024",
-    "tags": [
-      "multimodal",
-      "3d"
-    ],
     "description": "Language-embedded interactive radiance fields for reconstructing and controlling physical scenes.",
     "links": [
       [
@@ -371,7 +336,8 @@
         "Project",
         "https://livescenes.github.io/"
       ]
-    ]
+    ],
+    "first_published": "2024-06-23"
   },
   {
     "id": "2401.06072",
@@ -387,15 +353,13 @@
     ],
     "year": 2024,
     "venue": "arXiv · 2024",
-    "tags": [
-      "reasoning"
-    ],
     "description": "Learning and forecasting over temporal knowledge graphs with large language models and historical event chains.",
     "links": [
       [
         "Paper",
         "https://arxiv.org/abs/2401.06072"
       ]
-    ]
+    ],
+    "first_published": "2024-01-11"
   }
 ]

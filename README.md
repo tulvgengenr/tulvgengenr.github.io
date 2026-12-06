@@ -19,7 +19,7 @@ In this repository, open **Settings → Pages**, choose **Deploy from a branch**
 ## Update the website
 
 - Edit `index.html` for the introduction, news, publication cards, and project links.
-- Edit `stylesheet.css` for appearance and mobile layout; `site.js` handles topic filtering, author expansion, copying the bio, and navigation.
-- `publications.json` is a structured reference copy of the publication metadata. The page renders directly from `index.html`; update both when changing publication metadata.
+- Edit `stylesheet.css` for appearance and mobile layout; `site.js` handles author expansion, copying the bio, and navigation.
+- `publications.json` is a structured reference copy of the publication metadata. Keep papers ordered by publication year, newest first, and by first public release within the same year. The page renders directly from `index.html`; update both when changing publication metadata.
 - Replace `avatar.jpg` with your preferred portrait, keep the image dimensions in `index.html` in sync, and update the footer date and `sitemap.xml` when publishing changes.
 - A CV, awards, and service section can be added when their details are provided.

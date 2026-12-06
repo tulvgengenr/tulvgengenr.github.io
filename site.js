@@ -1,27 +1,7 @@
 const articles = [...document.querySelectorAll('.publication')];
-const filters = [...document.querySelectorAll('.tag-btn')];
-for (const button of filters) {
-  const tag = button.dataset.tag;
-  const count = articles.filter(article => tag === 'all' || article.dataset.tags.split(',').includes(tag)).length;
-  const badge = document.createElement('span');
-  badge.className = 'tag-count';
-  badge.textContent = count;
-  button.append(badge);
-  button.addEventListener('click', () => {
-    for (const item of filters) {
-      const selected = item === button;
-      item.classList.toggle('active', selected);
-      item.setAttribute('aria-pressed', String(selected));
-    }
-    for (const article of articles) article.hidden = tag !== 'all' && !article.dataset.tags.split(',').includes(tag);
-    document.getElementById('filter-status').textContent = `${count} publication${count === 1 ? '' : 's'} · ${button.firstChild.textContent.trim()}`;
-  });
-}
-document.getElementById('filter-status').textContent = `${articles.length} publications · All`;
 
 function updateAuthorToggles() {
   for (const article of articles) {
-    if (article.hidden) continue;
     const authors = article.querySelector('.publication-authors');
     const button = article.querySelector('.author-toggle');
     const overflow = authors.scrollHeight > authors.clientHeight + 1;
@@ -38,7 +18,6 @@ for (const button of document.querySelectorAll('.author-toggle')) {
 updateAuthorToggles();
 document.fonts.ready.then(updateAuthorToggles);
 window.addEventListener('resize', updateAuthorToggles, {passive:true});
-document.getElementById('tagFilter').addEventListener('click', updateAuthorToggles);
 
 let toastTimeout;
 document.getElementById('copy-bio').addEventListener('click', async () => {
