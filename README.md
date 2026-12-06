@@ -1,6 +1,6 @@
 # Junzhe Li · Personal Homepage
 
-Live site: https://tulvgengenr.github.io/academic-homepage/
+Live site: https://tulvgengenr.github.io/
 
 An English academic homepage adapted from [w-r-s/academic-homepage-template](https://github.com/w-r-s/academic-homepage-template), based on template commit `3e688b9cdb8928aa90ce2469b932cd4661723f97`.
 
