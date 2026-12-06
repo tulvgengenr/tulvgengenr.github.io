@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tulvgengenr.github.io/sitemap.xml
