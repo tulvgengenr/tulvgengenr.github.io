@@ -21,7 +21,7 @@ In this repository, open **Settings → Pages**, choose **Deploy from a branch**
 - Edit `index.html` for the introduction, news, publication cards, and project links.
 - Edit `stylesheet.css` for appearance and mobile layout; `site.js` handles topic filtering, author expansion, copying the bio, and navigation.
 - `publications.json` is a structured reference copy of the publication metadata. The page renders directly from `index.html`; update both when changing publication metadata.
-- Replace `avatar.webp` with your preferred portrait and update the footer date and `sitemap.xml` when publishing changes.
+- Replace `avatar.jpg` with your preferred portrait, keep the image dimensions in `index.html` in sync, and update the footer date and `sitemap.xml` when publishing changes.
 - A CV, awards, and service section can be added when their details are provided.
 
 ## Content sources
@@ -37,4 +37,4 @@ Position, research responsibilities, education, advisor, email, and personal bel
 
 The Chinese and English Scholar entries for the cross-cluster data migration article are merged into a single publication. Citation counts are linked to Scholar instead of stored as a fixed snapshot.
 
-The portrait is from the public Scholar profile. MixGRPO, UniF²ace, and HunyuanImage figures come from their linked official project pages and repositories. The mountain image and cursor assets come from the homepage template. These assets remain subject to their original owners' rights.
+The portrait is the original JPEG provided by Junzhe Li, preserved without resizing or recompression. MixGRPO, UniF²ace, and HunyuanImage figures come from their linked official project pages and repositories. The mountain image and cursor assets come from the homepage template. These assets remain subject to their original owners' rights.
