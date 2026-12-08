@@ -1,5 +1,107 @@
 [
   {
+    "id": "2507.21802",
+    "title": "MixGRPO: Unlocking Flow-based GRPO Efficiency with Mixed ODE-SDE",
+    "authors": [
+      "Junzhe Li",
+      "Yutao Cui",
+      "Tao Huang",
+      "Weijie Kong",
+      "Yiming Cheng",
+      "Chuxuan Zeng",
+      "Yinping Ma",
+      "Chun Fan",
+      "Miles Yang",
+      "Zhao Zhong",
+      "Liefeng Bo"
+    ],
+    "year": 2026,
+    "venue": "ECCV 2026",
+    "image": "assets/publications/mixgrpo.webp",
+    "highlight": true,
+    "description": "Efficient reinforcement learning for flow-matching models through mixed ODE–SDE sampling and a sliding optimization window.",
+    "links": [
+      [
+        "Paper",
+        "https://arxiv.org/abs/2507.21802"
+      ],
+      [
+        "Project",
+        "https://tulvgengenr.github.io/MixGRPO-Project-Page/"
+      ],
+      [
+        "Code",
+        "https://github.com/Tencent-Hunyuan/MixGRPO"
+      ],
+      [
+        "Model",
+        "https://huggingface.co/tulvgengenr/MixGRPO"
+      ]
+    ],
+    "first_published": "2025-07-29",
+    "image_width": 1440,
+    "image_height": 903,
+    "image_source": {
+      "url": "https://tulvgengenr.github.io/MixGRPO-Project-Page/static/images/prelab2.png",
+      "figure": "Official MixGRPO sampling strategy and generated image teaser"
+    }
+  },
+  {
+    "id": "2503.08120",
+    "title": "UniF²ace: A Unified Fine-grained Face Understanding and Generation Model",
+    "authors": [
+      "Junzhe Li",
+      "Sifan Zhou",
+      "Liya Guo",
+      "Xuerui Qiu",
+      "Linrui Xu",
+      "Delin Qu",
+      "Tingting Long",
+      "Chun Fan",
+      "Ming Li",
+      "Hehe Fan",
+      "Jun Liu",
+      "Shuicheng Yan"
+    ],
+    "year": 2026,
+    "venue": "ICLR 2026",
+    "image": "assets/publications/unif2ace.webp",
+    "highlight": true,
+    "description": "A unified model for fine-grained face understanding and generation, with dual discrete diffusion and a multi-level mixture-of-experts architecture.",
+    "links": [
+      [
+        "Paper",
+        "https://arxiv.org/abs/2503.08120"
+      ],
+      [
+        "Project",
+        "https://tulvgengenr.github.io/UniF2ace-Project-Page/"
+      ],
+      [
+        "Code",
+        "https://github.com/tulvgengenr/UniF2ace"
+      ],
+      [
+        "Dataset",
+        "https://huggingface.co/datasets/tulvgengenr/UniF2ace-130K"
+      ]
+    ],
+    "first_published": "2025-03-11",
+    "image_width": 1360,
+    "image_height": 701,
+    "image_source": {
+      "url": "https://arxiv.org/pdf/2503.08120",
+      "page": 2,
+      "figure": "Figure 1: fine-grained face understanding and generation teaser",
+      "crop_points": [
+        135,
+        79,
+        475,
+        256
+      ]
+    }
+  },
+  {
     "id": "2606.13289",
     "title": "HYDRA-X: Native Unified Multimodal Models with Holistic Visual Tokenizers",
     "authors": [
@@ -27,7 +129,21 @@
         "https://arxiv.org/abs/2606.13289"
       ]
     ],
-    "first_published": "2026-06-11"
+    "first_published": "2026-06-11",
+    "image": "assets/publications/hydra-x.webp",
+    "image_width": 1440,
+    "image_height": 798,
+    "image_source": {
+      "url": "https://arxiv.org/pdf/2606.13289",
+      "page": 2,
+      "figure": "Figure 1: unified image/video understanding, generation, and editing teaser",
+      "crop_points": [
+        90,
+        68,
+        505,
+        303
+      ]
+    }
   },
   {
     "id": "2605.23522",
@@ -51,9 +167,20 @@
       [
         "Paper",
         "https://arxiv.org/abs/2605.23522"
+      ],
+      [
+        "Code",
+        "https://github.com/Tencent-Hunyuan/Precise"
       ]
     ],
-    "first_published": "2026-05-22"
+    "first_published": "2026-05-22",
+    "image": "assets/publications/precise.webp",
+    "image_width": 1440,
+    "image_height": 767,
+    "image_source": {
+      "url": "https://github.com/Tencent-Hunyuan/Precise/blob/main/assets/figures/teaser.png",
+      "figure": "Official Precise method teaser"
+    }
   },
   {
     "id": "2605.12549",
@@ -80,7 +207,21 @@
         "https://github.com/linjiaping1/Re-Prefill"
       ]
     ],
-    "first_published": "2026-05-10"
+    "first_published": "2026-05-10",
+    "image": "assets/publications/re-prefill.webp",
+    "image_width": 1440,
+    "image_height": 571,
+    "image_source": {
+      "url": "https://arxiv.org/pdf/2605.12549",
+      "page": 4,
+      "figure": "Figure 2: Re-Prefill method overview",
+      "crop_points": [
+        105,
+        70,
+        507,
+        229
+      ]
+    }
   },
   {
     "id": "2603.15228",
@@ -106,9 +247,20 @@
       [
         "Paper",
         "https://arxiv.org/abs/2603.15228"
+      ],
+      [
+        "Code",
+        "https://github.com/Tencent-Hunyuan/HYDRA"
       ]
     ],
-    "first_published": "2026-03-16"
+    "first_published": "2026-03-16",
+    "image": "assets/publications/hydra.webp",
+    "image_width": 1134,
+    "image_height": 681,
+    "image_source": {
+      "url": "https://github.com/Tencent-Hunyuan/HYDRA/blob/main/assets/teaser.png",
+      "figure": "Official HYDRA image generation teaser"
+    }
   },
   {
     "id": "2602.02548",
@@ -134,117 +286,21 @@
         "https://github.com/ZephinueCode/ToolTok"
       ]
     ],
-    "first_published": "2026-01-30"
-  },
-  {
-    "id": "2507.21802",
-    "title": "MixGRPO: Unlocking Flow-based GRPO Efficiency with Mixed ODE-SDE",
-    "authors": [
-      "Junzhe Li",
-      "Yutao Cui",
-      "Tao Huang",
-      "Weijie Kong",
-      "Yiming Cheng",
-      "Chuxuan Zeng",
-      "Yinping Ma",
-      "Chun Fan",
-      "Miles Yang",
-      "Zhao Zhong",
-      "Liefeng Bo"
-    ],
-    "year": 2026,
-    "venue": "ECCV 2026",
-    "image": "mixgrpo.webp",
-    "highlight": true,
-    "description": "Efficient reinforcement learning for flow-matching models through mixed ODE–SDE sampling and a sliding optimization window.",
-    "links": [
-      [
-        "Paper",
-        "https://arxiv.org/abs/2507.21802"
-      ],
-      [
-        "Project",
-        "https://tulvgengenr.github.io/MixGRPO-Project-Page/"
-      ],
-      [
-        "Code",
-        "https://github.com/Tencent-Hunyuan/MixGRPO"
-      ],
-      [
-        "Model",
-        "https://huggingface.co/tulvgengenr/MixGRPO"
+    "first_published": "2026-01-30",
+    "image": "assets/publications/tooltok.webp",
+    "image_width": 1440,
+    "image_height": 915,
+    "image_source": {
+      "url": "https://arxiv.org/pdf/2602.02548",
+      "page": 4,
+      "figure": "Figure 3: ToolTok pipeline",
+      "crop_points": [
+        57,
+        65,
+        539,
+        375
       ]
-    ],
-    "first_published": "2025-07-29"
-  },
-  {
-    "id": "2503.08120",
-    "title": "UniF²ace: A Unified Fine-grained Face Understanding and Generation Model",
-    "authors": [
-      "Junzhe Li",
-      "Sifan Zhou",
-      "Liya Guo",
-      "Xuerui Qiu",
-      "Linrui Xu",
-      "Delin Qu",
-      "Tingting Long",
-      "Chun Fan",
-      "Ming Li",
-      "Hehe Fan",
-      "Jun Liu",
-      "Shuicheng Yan"
-    ],
-    "year": 2026,
-    "venue": "ICLR 2026",
-    "image": "unif2ace.webp",
-    "highlight": true,
-    "description": "A unified model for fine-grained face understanding and generation, with dual discrete diffusion and a multi-level mixture-of-experts architecture.",
-    "links": [
-      [
-        "Paper",
-        "https://arxiv.org/abs/2503.08120"
-      ],
-      [
-        "Project",
-        "https://tulvgengenr.github.io/UniF2ace-Project-Page/"
-      ],
-      [
-        "Code",
-        "https://github.com/tulvgengenr/UniF2ace"
-      ],
-      [
-        "Dataset",
-        "https://huggingface.co/datasets/tulvgengenr/UniF2ace-130K"
-      ]
-    ],
-    "first_published": "2025-03-11"
-  },
-  {
-    "id": "2509.23951",
-    "title": "HunyuanImage 3.0 Technical Report",
-    "authors": [
-      "Tencent Hunyuan Foundation Model Team (including Junzhe Li)"
-    ],
-    "year": 2025,
-    "venue": "Technical report · 2025",
-    "image": "hunyuanimage.webp",
-    "highlight": true,
-    "description": "A native multimodal foundation model unifying image understanding and generation in an autoregressive mixture-of-experts framework.",
-    "links": [
-      [
-        "Paper",
-        "https://arxiv.org/abs/2509.23951"
-      ],
-      [
-        "Code",
-        "https://github.com/Tencent-Hunyuan/HunyuanImage-3.0"
-      ],
-      [
-        "Model",
-        "https://huggingface.co/tencent/HunyuanImage-3.0"
-      ]
-    ],
-    "first_published": "2025-09-28"
+    }
   },
   {
     "id": "jfm",
@@ -265,29 +321,14 @@
         "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=lQsMoJsAAAAJ&pagesize=100&citation_for_view=lQsMoJsAAAAJ:YsMSGLbcyi4C"
       ]
     ],
-    "first_published": "2025-08-15"
-  },
-  {
-    "id": "migration",
-    "title": "Design and Implementation of a Cross-cluster Data Migration System for Computational Networks",
-    "authors": [
-      "Junzhe Li",
-      "Zhenxin Fu",
-      "Honghui Yang",
-      "Yinping Ma",
-      "Ruomiao Li",
-      "Chun Fan"
-    ],
-    "year": 2025,
-    "venue": "Computer Engineering & Science 47(5), 775 · 2025",
-    "description": "面向算力网络的跨集群数据迁移系统的设计和实现。",
-    "links": [
-      [
-        "Scholar",
-        "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=lQsMoJsAAAAJ&pagesize=100&citation_for_view=lQsMoJsAAAAJ:2osOgNQ5qMEC"
-      ]
-    ],
-    "first_published": "2025-05"
+    "first_published": "2025-08-15",
+    "image": "assets/publications/pinns-two-phase-flow.webp",
+    "image_width": 999,
+    "image_height": 958,
+    "image_source": {
+      "url": "https://static.cambridge.org//content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0022112025104485/resource/name/optimisedImage-png-S0022112025104485_figAb.jpg?pub-status=live",
+      "figure": "Publisher graphical abstract"
+    }
   },
   {
     "id": "2503.14569",
@@ -309,7 +350,21 @@
         "https://arxiv.org/abs/2503.14569"
       ]
     ],
-    "first_published": "2025-03-18"
+    "first_published": "2025-03-18",
+    "image": "assets/publications/potential-score-matching.webp",
+    "image_width": 1440,
+    "image_height": 547,
+    "image_source": {
+      "url": "https://arxiv.org/pdf/2503.14569",
+      "page": 8,
+      "figure": "Figure 2: molecular structure sampling results",
+      "crop_points": [
+        72,
+        62,
+        540,
+        247
+      ]
+    }
   },
   {
     "id": "2406.16038",
@@ -337,7 +392,21 @@
         "https://livescenes.github.io/"
       ]
     ],
-    "first_published": "2024-06-23"
+    "first_published": "2024-06-23",
+    "image": "assets/publications/livescene.webp",
+    "image_width": 1440,
+    "image_height": 405,
+    "image_source": {
+      "url": "https://arxiv.org/pdf/2406.16038",
+      "page": 1,
+      "figure": "Figure 1: language-interactive scene control teaser",
+      "crop_points": [
+        107,
+        226,
+        506,
+        348
+      ]
+    }
   },
   {
     "id": "2401.06072",
@@ -360,6 +429,20 @@
         "https://arxiv.org/abs/2401.06072"
       ]
     ],
-    "first_published": "2024-01-11"
+    "first_published": "2024-01-11",
+    "image": "assets/publications/chain-of-history.webp",
+    "image_width": 856,
+    "image_height": 574,
+    "image_source": {
+      "url": "https://arxiv.org/pdf/2401.06072",
+      "page": 1,
+      "figure": "Figure 1: Chain of History teaser",
+      "crop_points": [
+        305,
+        207,
+        529,
+        360
+      ]
+    }
   }
 ]

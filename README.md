@@ -18,8 +18,8 @@ In this repository, open **Settings → Pages**, choose **Deploy from a branch**
 
 ## Update the website
 
-- Edit `index.html` for the introduction, news, publication cards, and project links.
+- Edit `index.html` for the introduction, news, experience, project showcases, and publication cards. Organization logos are stored as SVG files in `assets/logos/`; project images and animations are stored in `assets/projects/`; publication thumbnails are stored in `assets/publications/`. Click a paper thumbnail to view its full-size image.
 - Edit `stylesheet.css` for appearance and mobile layout; `site.js` handles author expansion, copying the bio, and navigation.
-- `publications.json` is a structured reference copy of the publication metadata. Keep papers ordered by publication year, newest first, and by first public release within the same year. The page renders directly from `index.html`; update both when changing publication metadata.
+- `publications.json` is a structured reference copy of the publication metadata. Keep MixGRPO and UniF²ace first, then order the remaining papers by publication year, newest first, and by first public release within the same year. The page renders directly from `index.html`; update both when changing publication metadata. Each paper records its image dimensions and original figure source in `image_source`.
 - Replace `avatar.jpg` with your preferred portrait, keep the image dimensions in `index.html` in sync, and update the footer date and `sitemap.xml` when publishing changes.
 - A CV, awards, and service section can be added when their details are provided.
